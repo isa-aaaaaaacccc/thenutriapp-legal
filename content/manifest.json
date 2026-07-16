@@ -1,0 +1,22 @@
+{
+  "articles": [
+    {
+      "slug": "terms-of-use",
+      "title": "Terms of Use",
+      "summary": "The rules and agreements that apply when you use TheNutriApp, including your responsibilities and ours.",
+      "file": "terms-of-use.md"
+    },
+    {
+      "slug": "privacy-policy",
+      "title": "Privacy Policy",
+      "summary": "What personal data we collect, why we collect it, and the choices you have about it.",
+      "file": "privacy-policy.md"
+    },
+    {
+      "slug": "acceptable-use-policy",
+      "title": "Acceptable Use Policy",
+      "summary": "The behaviors and content that are and aren't allowed on the platform.",
+      "file": "acceptable-use-policy.md"
+    }
+  ]
+}
