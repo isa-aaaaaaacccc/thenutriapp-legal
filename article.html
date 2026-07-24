@@ -3,33 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title id="doc-title">Legal — TheNutriApp</title>
+<title id="doc-title">Policy</title>
 <meta id="doc-description" name="description" content="">
 <link rel="stylesheet" href="/css/style.css">
 </head>
 <body data-slug="">
-
-<header class="site-header">
-  <div class="site-header__inner">
-    <a class="brand" href="/">
-      <span class="brand__mark">N</span>
-      TheNutriApp
-      <span class="brand__suffix">Legal</span>
-    </a>
-    <nav class="site-header__nav" aria-label="Legal navigation">
-      <a href="/articles/terms-of-use">Terms of Use</a>
-      <a href="/articles/privacy-policy">Privacy Policy</a>
-      <a href="/articles/acceptable-use-policy">Acceptable Use</a>
-    </nav>
-  </div>
-</header>
 
 <main class="page-shell">
 
   <!-- Hero: title centered, updated date + read time below -->
   <section class="hero">
     <div class="hero__inner">
-      <nav class="docket" id="hero-breadcrumbs" aria-label="Breadcrumb"></nav>
       <h1 class="hero__title" id="hero-title">Loading…</h1>
       <div class="hero__meta">
         <span id="hero-updated"></span>
@@ -103,7 +87,7 @@
       const current = articles[index];
 
       if (!current) {
-        contentEl.innerHTML = `<p class="article-status">This document doesn't exist. <a href="/">Back to Legal Center</a>.</p>`;
+        contentEl.innerHTML = `<p class="article-status">This document doesn't exist. <a href="/">Back to policies</a>.</p>`;
         return;
       }
 
@@ -118,15 +102,9 @@
       const summary = meta.summary || current.summary || '';
 
       // Head
-      document.title = `${title} — TheNutriApp Legal`;
-      document.getElementById('doc-title').textContent = `${title} — TheNutriApp Legal`;
+      document.title = title;
+      document.getElementById('doc-title').textContent = title;
       document.getElementById('doc-description').setAttribute('content', summary);
-
-      // Breadcrumbs (docket path)
-      document.getElementById('hero-breadcrumbs').innerHTML = Legal.renderBreadcrumbs([
-        { label: 'Legal', href: '/' },
-        { label: title }
-      ]);
 
       // Hero
       document.getElementById('hero-title').textContent = title;
