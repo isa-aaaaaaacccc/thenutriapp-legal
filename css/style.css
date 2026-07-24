@@ -3,7 +3,7 @@
    Reusable across every page on legal.thenutriapp.com
    ========================================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
   /* --- Brand --- */
@@ -25,7 +25,6 @@
   --color-line-strong: #C9D2DA;
 
   /* --- Type --- */
-  --font-display: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
   /* --- Layout --- */
@@ -68,7 +67,7 @@ a:hover { text-decoration: underline; }
 }
 
 h1, h2, h3, h4 {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   color: var(--color-ink);
   line-height: 1.25;
   margin: 0 0 0.6em;
@@ -83,75 +82,6 @@ p { margin: 0 0 1.1em; }
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
-
-/* =========================================================
-   Site header — used on every page
-   ========================================================= */
-
-.site-header {
-  border-bottom: 1px solid var(--color-line);
-  background: var(--color-surface);
-  position: sticky;
-  top: 0;
-  z-index: 20;
-}
-
-.site-header__inner {
-  max-width: var(--page-width);
-  margin: 0 auto;
-  padding: 18px 24px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
-.brand {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-  color: var(--color-ink);
-  font-family: var(--font-body);
-  font-weight: 700;
-  font-size: 16px;
-  letter-spacing: -0.01em;
-}
-.brand:hover { text-decoration: none; }
-
-.brand__mark {
-  width: 26px;
-  height: 26px;
-  border-radius: 7px;
-  background: var(--color-primary);
-  color: #fff;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 14px;
-}
-
-.brand__suffix {
-  font-weight: 500;
-  color: var(--color-muted);
-  font-size: 13px;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-  border-left: 1px solid var(--color-line-strong);
-  padding-left: 8px;
-}
-
-.site-header__nav {
-  display: flex;
-  gap: 22px;
-  font-size: 14px;
-  font-weight: 500;
-}
-.site-header__nav a {
-  color: var(--color-ink-soft);
-}
-.site-header__nav a:hover { color: var(--color-primary); }
 
 /* =========================================================
    Breadcrumbs — the "docket path"
@@ -215,7 +145,7 @@ p { margin: 0 0 1.1em; }
 }
 
 .hero__title {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-weight: 600;
   font-size: clamp(32px, 5vw, 48px);
   color: #fff;
@@ -256,44 +186,12 @@ p { margin: 0 0 1.1em; }
   min-height: 60vh;
 }
 
-/* =========================================================
-   Index page — article listing
-   ========================================================= */
-
-.index-hero {
-  padding: 56px 24px 40px;
-  max-width: var(--page-width);
-  margin: 0 auto;
-}
-
-.index-hero__eyebrow {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--color-accent-dark);
-  margin: 0 0 14px;
-}
-
-.index-hero__title {
-  font-size: clamp(30px, 4.2vw, 44px);
-  max-width: 620px;
-  margin-bottom: 14px;
-}
-
-.index-hero__sub {
-  color: var(--color-ink-soft);
-  max-width: 560px;
-  font-size: 16px;
-  margin-bottom: 0;
-}
-
 .article-list {
   max-width: var(--page-width);
   margin: 0 auto;
-  padding: 8px 24px 72px;
+  padding: 40px 24px 72px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -316,7 +214,7 @@ p { margin: 0 0 1.1em; }
 }
 
 .article-card__title {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-size: 21px;
   font-weight: 600;
   margin: 0;
@@ -518,7 +416,7 @@ p { margin: 0 0 1.1em; }
 }
 
 .article-nav__title {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-size: 16px;
   font-weight: 600;
 }
@@ -602,8 +500,8 @@ p { margin: 0 0 1.1em; }
    ========================================================= */
 
 @media (max-width: 640px) {
-  .site-header__nav { display: none; }
   .hero { padding: 32px 20px 44px; }
+  .article-list { grid-template-columns: 1fr; padding: 28px 20px 56px; }
   .article-actions { justify-content: flex-start; }
   .article-nav { flex-direction: column; }
   .article-nav__link, .article-nav__link--next { max-width: 100%; align-items: flex-start; text-align: left; }

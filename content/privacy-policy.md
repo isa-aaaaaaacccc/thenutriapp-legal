@@ -1,131 +1,108 @@
 ---
 title: Privacy Policy
-updated: July 16, 2026
-readTime: 14 min read
-summary: What personal data we collect, why we collect it, and the choices you have about it.
+updated: July 20, 2026
+readTime: 12 min read
+summary: How Nutri collects, uses, stores, and protects personal data for its Singapore service.
 ---
 
-## 1. Introduction
+## 1. Who We Are and Scope
 
-Nutri is based in Singapore, and this Privacy Policy explains how Nutri ("we", "us", "our") collects, uses, and shares information when you use our Platform. Much of what we handle is health information, so we treat it as highly sensitive: we collect no more than we need, we tell you plainly why we need it, and we give you real control over it — including the choice to keep sensitive data on your device instead of syncing it to the cloud. Your health information is stored privately and only with your consent, and we maintain strict access controls to prevent any user's data from being accessed by unauthorized individuals, including other users.
+Nutri is a Singapore service. This Privacy Policy explains how Nutri ("we", "us", or "our") handles personal data when you use the Nutri app and related support services (the **Platform**).
 
-## 2. Information We Collect
+Our data protection contact is **privacy@nutri.com**. You may use this address for questions, complaints, withdrawal of consent, and requests to access or correct your personal data.
 
-We separate **required** information (needed for the Platform's core features to work) from **optional** information (only collected if you choose to provide it or turn on a feature).
+This Policy is intended to meet the notification requirements under Singapore's Personal Data Protection Act 2012 ("PDPA"). It applies to personal data we collect, use, disclose, or control. It does not apply to data that remains solely on your device and is never transmitted to us, except where this Policy specifically says otherwise.
 
-**Account details** *(required)* — name, email address, and password, used to create and secure your account.
+## 2. Personal Data We Collect
 
-**Date of birth** *(required)* — used to calculate age-appropriate nutritional targets and confirm you meet our minimum age requirement (see Section 9).
+We collect the following categories of data, depending on the features you choose to use.
 
-**Sex** *(required for personalized recommendations)* — used as a physiological factor in calculating calorie, macronutrient, and nutrient-reference targets. You may skip this field, but your recommendations will be based on general population averages rather than tailored to you.
+**Account and profile data** — your name, email address, password or sign-in credentials, phone number, date of birth, nationality, gender or sex, profile image, and onboarding preferences or completion status. Some profile fields are optional. We use account and profile data to create and secure your account, provide profile features, personalise applicable features, and communicate about your account.
 
-**Ethnicity** *(optional)* — some nutrition and health-risk reference ranges (e.g., certain BMI or metabolic thresholds) vary by ethnicity. We only ask for this if you choose to share it, and only use it to make those specific calculations more accurate. Leaving it blank does not disable the app.
+**Nutrition and hydration data** — foods, meals, nutrition values, saved food entries, water and other beverage logs, times and dates of entries, and nutrition goals or preferences. We use this data to provide logging, charts, summaries, reminders, and nutrition insights.
 
-**Body measurements** *(optional but recommended)* — height, weight, and measurements you log (e.g., waist circumference), used to calculate nutritional needs, track trends, and personalize goals.
+**Fitness, activity, and sleep data** — activity energy, distance, heart rate, exercise time, workouts, workout routes where you permit access, cycling information, sleep information, and related fitness preferences. We use this data to show activity and sleep features, trends, and summaries.
 
-**Nutrition logs** *(core feature data)* — meals, foods, and notes you log, used to generate your nutrition insights and history.
+**Mental wellbeing data** — mood entries, wellbeing questionnaire responses, health conditions or diagnoses you choose to enter, and related preferences. We use this data to provide the wellbeing features and summaries you select.
 
-**Fitness and sleep data** *(optional)* — steps, workouts, heart rate, and sleep duration/quality, either entered manually or imported from a connected device (Section 4). Used to adjust calorie and recovery recommendations and to display trends.
+**Medical and health-record data** — medical reports and their titles, dates, categories, condition tags, notes, visit records, medications, allergies, measurements, and similar health information you choose to enter or upload. We use it to display and organise your health records in the app.
 
-**Health records and vital signs** *(optional)* — information such as blood glucose, blood pressure, lab results, or clinician-provided data that you choose to enter or import from a healthcare provider. Used only to display trends and, where relevant, to refine nutrition recommendations. This is the most sensitive category we handle; see Sections 5–6 for the extra controls that apply to it.
+**Apple Health data** — if you grant permission through Apple Health, we may read the categories Apple authorises, including activity, heart-rate, workout, workout-route, sleep, and nutrition information. When you authorise writing, we may write nutrition entries that you create in Nutri to Apple Health. Apple Health access is controlled by Apple’s permission settings as well as the controls available in Nutri.
 
-**Health goals** *(optional)* — goals you set (e.g., weight management, managing a health condition, athletic performance), used to tailor recommendations and progress tracking.
+**Device, settings, and support data** — app settings and permissions, device and operating-system information needed to operate the app, notification settings, and the contents of messages or files you send to customer support. We use this data to operate, secure, troubleshoot, and support the Platform.
 
-**Location** *(optional)* — approximate or precise location, only if you enable it, used to personalize local recommendations (e.g., regional food databases, restaurant suggestions) and for local regulatory compliance. You can turn this off at any time in Settings.
+We do not currently use advertising trackers to collect health data, and we do not sell personal data or use health data for targeted advertising.
 
-**Information from a device, provider, or integration** *(optional)* — data imported from services you connect, such as Apple Health, wearables, or healthcare providers. Section 4 describes this in detail.
+## 3. Why We Collect, Use, and Disclose Personal Data
 
-**Information collected automatically** — device information, app usage analytics, and crash reports, used to keep the Platform working and to improve it. This does not include your health data.
+We collect, use, and disclose personal data only for purposes a reasonable person would consider appropriate in the circumstances, including to:
 
-## 3. How We Use Your Information
+- provide, maintain, personalise, and secure the Platform;
+- create and administer accounts, authenticate users, and prevent fraud or misuse;
+- process the health, nutrition, fitness, sleep, and wellbeing information needed for features you choose to use;
+- back up and restore selected account data across devices where cloud sync is enabled;
+- send reminders or other notifications you enable;
+- respond to support requests and communicate important service or policy changes;
+- comply with applicable law, enforce our terms, and protect the rights, safety, and security of Nutri and our users; and
+- improve reliability and fix defects using non-health technical information where reasonably necessary.
 
-| We use it to... | Which data this applies to |
-|---|---|
-| Calculate your nutritional needs | Date of birth, sex, ethnicity (if provided), body measurements, health goals |
-| Display health and fitness trends | Nutrition logs, fitness and sleep data, health records and vital signs, body measurements |
-| Personalize local recommendations | Location |
-| Synchronize your profile across devices | Account details, and any category you choose to sync (Section 5) |
-| Secure your account and prevent fraud | Account details, device information |
-| Improve and maintain the Platform | App usage analytics, crash reports |
-| Comply with legal obligations | Account details, records required by applicable law |
+Nutri's calculations, trends, and recommendations are generated from the information you provide or authorise us to access. They are informational only and do not make medical diagnoses, determine eligibility for a service, or replace professional medical advice.
 
-We do not use your health information — nutrition logs, fitness or sleep data, health records and vital signs, body measurements, health goals, ethnicity, or date of birth — to serve targeted advertising, and we do not sell it. See Section 8.
+## 4. Consent and Your Choices
 
-## 4. Connected Services: Apple Health, Wearables, and Healthcare Providers
+We obtain consent before collecting, using, or disclosing personal data where the PDPA requires it. By providing personal data or enabling an optional feature after receiving this Policy and any relevant in-app notice, you consent to its handling for the stated purposes.
 
-If you choose to connect Apple Health, a wearable device, a healthcare provider, or another third-party service:
+You may decline optional fields and permissions. You can change device permissions, Apple Health permissions, notification preferences, and the available cloud-sync settings in the app or in your device settings. Withdrawing consent may mean that a feature cannot operate, that data cannot be restored across devices, or that we need to close your account where the data is necessary to provide the Platform. We will explain material consequences when you make a withdrawal request.
 
-- **What we import** is limited to the categories you specifically authorize during the connection process (for example: steps, heart rate, sleep, weight, or lab values). We display exactly which data types a connection will share before you confirm it.
-- **Why we access it** — solely to power the features described in Section 3 (nutrition calculations, trend displays, and cross-device sync). We do not access connected accounts for any other purpose.
-- **How to revoke permission** — you can disconnect any integration at any time in Settings > Connected Services, or directly through the third party's own permission settings (e.g., the Health app on iOS). Revoking access stops future imports. Previously imported data is retained subject to the same retention rules described in Section 6.
-- **What we don't do** — data imported through a connection is not used for advertising, not sold, and not disclosed beyond the purposes you've authorized and the sharing described in Section 7.
+## 5. Storage, Cloud Sync, and Retention
 
-## 5. On-Device vs. Cloud Sync
+Some data is stored on your device. Medical reports and records are currently stored locally in the app; Nutri does not upload the contents of those medical records to its cloud service. Removing the app, resetting your device, or deleting a record can permanently remove locally stored data. You are responsible for maintaining any copy you need.
 
-For sensitive health categories — health records and vital signs, fitness and sleep data, and body measurements — you can choose in Settings > Data & Sync whether that data:
+If you use an account, Nutri uses cloud services to store account and selected app data. Nutrition and water cloud backup settings are enabled by default and can be changed in the app. When enabled, nutrition and water logs are sent to our cloud service so they can be backed up and restored. Fitness and mental-wellbeing backup data associated with your account may also be synchronised to provide those features. Do not enable or use a feature if you do not want the corresponding data handled in this way.
 
-- stays **on your device only** (not transmitted to our servers, and not available if you switch devices), or
-- **syncs to the cloud** so it's available across your devices, backed up, and used in the recommendations described in Section 3.
+We retain account and cloud-synchronised data while your account is active, unless a shorter period is needed for a specific feature. Locally stored nutrition logs are generally retained for up to 30 days and locally stored water logs for up to 366 days; you may delete entries earlier where the app provides that control. We retain other data only as long as reasonably necessary for the purposes described in this Policy, to resolve disputes, meet legal obligations, or protect our rights. We will securely delete or anonymise personal data when it is no longer needed.
 
-You can change this choice at any time. Switching from cloud to device-only removes that category from our servers going forward; it will no longer be available across your other devices.
+## 6. How We Share Personal Data
 
-## 6. Your Rights & Choices
+We do not sell personal data. We may disclose personal data only as follows:
 
-You can, at any time, through Settings or by contacting **privacy@nutri.com**:
+- **Supabase** provides cloud database, authentication, and private file-storage services used to operate Nutri accounts, cloud backups, and profile images. It acts as our service provider and may process personal data only to provide those services to us.
+- **Apple Health** receives data only when you authorise Nutri to write to Apple Health, and Nutri receives Apple Health data only when you authorise the read permissions.
+- **Service providers** may help us provide hosting, email, customer support, security, or technical maintenance. They are permitted to use personal data only to provide services to us and under appropriate confidentiality and security obligations.
+- **Authorities and professional advisers** may receive data when required by law, valid legal process, or where reasonably necessary to protect rights, safety, or security.
+- **A successor organisation** may receive data as part of a merger, acquisition, financing, or sale of assets, subject to applicable law and this Policy.
 
-- **Access** a copy of the personal data we hold about you.
-- **Correct** inaccurate information.
-- **Export** your data in a portable format.
-- **Withdraw permission** for any optional category or connected service without affecting your ability to use core features.
+We do not disclose health data to advertisers or use it for marketing.
 
-Nutri does not offer on-demand deletion of individual records; instead, your account and associated data are automatically and permanently deleted after 1 year of continuous inactivity (no login), as described below.
+## 7. Overseas Transfers
 
-**Retention and deletion:** we retain your information for as long as your account remains active. If you do not log in to Nutri for 1 year, your account and associated personal data are automatically deleted from our systems, except where we are required to retain certain records longer under applicable law (e.g., financial records). You can also request earlier correction, export, or withdrawal of specific data categories at any time via the controls in this section.
+Our service providers may process personal data outside Singapore. Before transferring personal data overseas, we take reasonable steps to ensure that the recipient is bound to provide a standard of protection comparable to that required under the PDPA.
 
-## 7. How We Share Your Information
+## 8. Security
 
-We do not sell your personal data. We may share information with:
+We use reasonable technical and organisational safeguards designed to protect personal data in our possession or control against unauthorised access, collection, use, disclosure, copying, modification, disposal, or similar risks. These safeguards include access controls, account authentication, encryption in transit, and security controls provided by our cloud service providers.
 
-- **Service providers** who help us operate the Platform under contracts that limit their use of your data to the services they provide us (cloud hosting, analytics, customer support). We maintain a current list of our sub-processors and their locations, available on request to privacy@nutri.com.
-- **Connected services** you explicitly authorize (Section 4).
-- **Legal authorities**, only where required by valid legal process, or to protect the rights and safety of our users, and only to the extent legally compelled. We will notify you of such a request unless we are legally prohibited from doing so.
+No system is completely secure. If a data breach is assessed as notifiable under the PDPA, we will notify the Personal Data Protection Commission and affected individuals as required by law.
 
-We never share health information for advertising or marketing purposes, and we never disclose it beyond what you've authorized in this section.
+## 9. Access, Correction, and Withdrawal Requests
 
-## 8. No Sale, No Targeted Advertising
+You may contact **privacy@nutri.com** to:
 
-We do not sell your personal data, and we do not use your health information (Section 2) to serve targeted or interest-based advertising. Any advertising on the Platform, if present, is not based on your nutrition logs, fitness or sleep data, health records, body measurements, health goals, ethnicity, or date of birth.
+- ask what personal data we hold about you and how we have used or disclosed it within the preceding year;
+- correct personal data that is inaccurate or incomplete;
+- withdraw consent for a stated purpose; or
+- ask questions or make a complaint about our personal-data practices.
 
-## 9. Security
+We may need to verify your identity and may charge a reasonable fee for an access request where permitted by the PDPA; if so, we will tell you before processing the request. We will respond within the period required by applicable law. Some requests may be limited where the PDPA permits or requires an exception.
 
-We use industry-standard technical and organizational safeguards, including encryption of data in transit and encryption of data at rest on our servers. Access to health information is restricted to personnel and systems that need it to operate the features described in Section 3, is logged and access-controlled, and is protected by strict systems designed to prevent any individual's data from being accessed by other users or unauthorized parties.
+## 10. Children
 
-**A note on encryption:** most of your data — nutrition logs, fitness and sleep data, body measurements, and similar categories — is protected with standard cloud encryption in transit and at rest, meaning Nutri retains the technical ability to access it as needed to provide the service (for example, to generate recommendations or respond to support requests).
+Nutri is not directed to children under 13, and we do not knowingly collect personal data from them. If you believe a child has provided personal data without appropriate consent, contact **privacy@nutri.com**. We will investigate and take appropriate action. Where a user is not able to provide valid consent under applicable law, consent must be provided by a parent or legal guardian.
 
-The **Medical Records upload feature** is different: it uses genuine end-to-end encryption (built on Apple's on-device cryptographic frameworks), meaning the file is encrypted on your device before it ever reaches us. We do not hold the keys, we do not save a decrypted copy, and we cannot access the contents of what you upload through this feature. This distinction matters, so we call it out specifically rather than implying it applies to all data — only Medical Records uploads carry this guarantee.
+## 11. Changes to This Policy
 
-No system is completely secure. In the event of a security incident affecting your personal data, we will notify affected users and relevant authorities as required by applicable law, and will describe the nature of the incident, the data involved, and the steps we're taking.
+We may update this Policy when our practices or the law changes. We will update the date above and, for material changes, provide an in-app notice or obtain fresh consent where required.
 
-## 10. Medical Disclaimer
+## 12. Contact Us
 
-Nutri's recommendations, insights, and trends are informational and educational. They are not medical advice, diagnosis, or treatment, and are not a substitute for care from a qualified healthcare professional. Always consult a doctor or other qualified provider with questions about a medical condition, before making changes based on the app, or before disregarding professional medical advice.
-
-## 11. Children's Privacy
-
-The Platform is not directed to children under 13, and we do not knowingly collect personal information from users under 13. Users between 13 and 16 years old may use the Platform only with parental or guardian consent and under applicable parental controls. Where local law sets a different age threshold for consent (including parental consent requirements), we apply that threshold instead. If you believe a child under 13 has provided us with personal information, contact us at privacy@nutri.com so we can investigate and remove it as appropriate.
-
-## 12. International Transfers
-
-Your information may be processed in countries other than your own, including the countries where our service providers (Section 7) operate. Where required, we put appropriate safeguards in place — such as standard contractual clauses or equivalent mechanisms — to protect data transferred internationally, and we apply this Policy's protections regardless of where the data is processed.
-
-## 13. Your Regional Rights
-
-As a Singapore-based company, we handle personal data in accordance with Singapore's Personal Data Protection Act (PDPA), including its consent, notification, and data breach obligations. Depending on where you live, additional rights or requirements may also apply — for example, under the EU/UK GDPR, US state privacy and health-data laws (including consumer health data laws such as Washington's My Health My Data Act and Virginia's Consumer Health Data Act), the California Consumer Privacy Act, or other regional health-privacy frameworks. Where these laws grant rights beyond Section 6 (such as the right to object to processing or restrict processing), we honor them for users in the relevant jurisdiction. Contact privacy@nutri.com to exercise any regional right.
-
-## 14. Changes to This Policy
-
-We may update this Privacy Policy periodically. Material changes — such as a new category of data collected, a new use, or a new type of sharing — will be communicated through the Platform (e.g., an in-app notice) before they take effect, and, where required by law, we will seek your renewed consent. The "Updated" date at the top of this page reflects the latest revision.
-
-## 15. Contact Us
-
-Questions, requests, or concerns about this Policy or your data can be sent to **privacy@nutri.com**.
+For privacy questions, requests, or complaints, contact our data protection contact at **privacy@nutri.com**.
