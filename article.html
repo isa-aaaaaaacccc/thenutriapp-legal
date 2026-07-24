@@ -26,46 +26,40 @@
     </div>
   </section>
 
-  <div class="article-wrap">
-    <div class="article-actions">
-      <button class="action-btn" data-action="save" type="button">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg>
-        Save
-      </button>
-      <button class="action-btn" data-action="print" type="button">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
-        Print
-      </button>
-      <button class="action-btn" data-action="share" type="button">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5 15.4 17.5M15.4 6.5 8.6 10.5"/></svg>
-        Share
-      </button>
+  <div class="article-layout">
+    <div class="article-wrap">
+      <div class="article-actions">
+        <button class="action-btn" data-action="save" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg>
+          Save
+        </button>
+        <button class="action-btn" data-action="print" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+          Print
+        </button>
+        <button class="action-btn" data-action="share" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5 15.4 17.5M15.4 6.5 8.6 10.5"/></svg>
+          Share
+        </button>
+      </div>
+
+      <article class="article-content" id="article-content">
+        <p class="article-status">Loading document…</p>
+      </article>
     </div>
 
-    <article class="article-content" id="article-content">
-      <p class="article-status">Loading document…</p>
-    </article>
+    <aside class="on-this-page" aria-labelledby="on-this-page-title">
+      <p class="on-this-page__title" id="on-this-page-title">On this page</p>
+      <nav class="on-this-page__links" id="on-this-page-links" aria-label="Article headings"></nav>
+    </aside>
   </div>
 
   <nav class="article-nav" id="article-nav" aria-label="More legal documents"></nav>
 
 </main>
 
-<footer class="site-footer">
-  <div class="site-footer__inner">
-    <span>© <span id="year"></span> TheNutriApp. All rights reserved.</span>
-    <div class="site-footer__links">
-      <a href="/articles/terms-of-use">Terms of Use</a>
-      <a href="/articles/privacy-policy">Privacy Policy</a>
-      <a href="/articles/acceptable-use-policy">Acceptable Use</a>
-    </div>
-  </div>
-</footer>
-
 <script src="/js/main.js"></script>
 <script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-
   function getSlugFromPath() {
     // Matches /articles/terms-of-use  (vercel.json rewrites this to /article.html)
     const match = window.location.pathname.match(/\/articles\/([a-z0-9-]+)/i);
@@ -113,6 +107,7 @@
 
       // Body (markdown -> HTML)
       contentEl.innerHTML = Legal.renderMarkdown(body);
+      Legal.buildTableOfContents(contentEl, document.getElementById('on-this-page-links'));
 
       // Prev / next navigation
       const prev = articles[index - 1];

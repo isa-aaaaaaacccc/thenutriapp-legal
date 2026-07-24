@@ -75,7 +75,7 @@ const Legal = (() => {
       const h = line.match(/^(#{1,4})\s+(.*)$/);
       if (h) {
         flushParagraph(); closeList();
-        const level = h[1].length + 1; // markdown h1 reserved for hero title, so ## -> h2
+        const level = Math.max(2, Math.min(4, h[1].length));
         html += `<h${level}>${inlineFormat(h[2])}</h${level}>\n`;
         continue;
       }
@@ -119,6 +119,44 @@ const Legal = (() => {
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/\*([^*]+)\*/g, '<em>$1</em>')
       .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
+  }
+
+  /** Add stable heading IDs and build the sticky "On this page" navigation. */
+  function buildTableOfContents(contentEl, navEl) {
+    if (!contentEl || !navEl) return;
+
+    const usedIds = new Set();
+    const headings = [...contentEl.querySelectorAll('h2, h3, h4')];
+
+    navEl.innerHTML = headings.map((heading, index) => {
+      const baseId = heading.textContent
+        .toLowerCase()
+        .trim()
+        .replace(/[^a-z0-9\s-]/g, '')
+        .replace(/\s+/g, '-') || `section-${index + 1}`;
+      let id = baseId;
+      let suffix = 2;
+      while (usedIds.has(id)) id = `${baseId}-${suffix++}`;
+      usedIds.add(id);
+      heading.id = id;
+
+      return `<a class="on-this-page__link on-this-page__link--${heading.tagName.toLowerCase()}" href="#${id}">${heading.textContent}</a>`;
+    }).join('');
+
+    const links = [...navEl.querySelectorAll('a')];
+    if (!headings.length) {
+      navEl.closest('.on-this-page').hidden = true;
+      return;
+    }
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        links.forEach(link => link.classList.toggle('is-active', link.hash === `#${entry.target.id}`));
+      });
+    }, { rootMargin: '-18% 0px -72% 0px' });
+
+    headings.forEach(heading => observer.observe(heading));
   }
 
   /** Build breadcrumb markup. trail = [{label, href?}] — last item has no href */
@@ -197,5 +235,5 @@ const Legal = (() => {
     toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 2200);
   }
 
-  return { loadManifest, parseFrontmatter, renderMarkdown, renderBreadcrumbs, bindArticleActions, showToast };
+  return { loadManifest, parseFrontmatter, renderMarkdown, buildTableOfContents, renderBreadcrumbs, bindArticleActions, showToast };
 })();
