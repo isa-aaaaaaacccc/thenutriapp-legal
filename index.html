@@ -3,68 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Policies</title>
-<meta name="description" content="Policies for using Nutri.">
+<title>Page Inaccessible</title>
+<meta name="description" content="This page is inaccessible at your service level.">
 <link rel="stylesheet" href="/css/style.css">
 </head>
-<body>
+<body class="access-page">
 
-<main class="page-shell">
-  <section class="article-list" id="article-list" aria-label="Legal documents">
-    <p class="article-status">Loading documents…</p>
+<main class="access-page__main">
+  <section class="access-notice" aria-labelledby="access-title">
+    <h1 class="access-notice__title" id="access-title">This page is inaccessible at your service level.</h1>
+    <a class="access-notice__button" href="https://thenutriapp.com">Return to home</a>
   </section>
 </main>
-
-<footer class="site-footer">
-  <div class="site-footer__inner">
-    <span>© <span id="year"></span> TheNutriApp. All rights reserved.</span>
-    <div class="site-footer__links">
-      <a href="/articles/terms-of-use">Terms of Use</a>
-      <a href="/articles/privacy-policy">Privacy Policy</a>
-      <a href="/articles/acceptable-use-policy">Acceptable Use</a>
-    </div>
-  </div>
-</footer>
-
-<script src="/js/main.js"></script>
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  (async function renderList() {
-    const listEl = document.getElementById('article-list');
-    try {
-      const articles = await Legal.loadManifest();
-
-      // Fetch each file's frontmatter so the card meta (date / read time) stays
-      // in sync with the markdown file automatically — edit the .md, list updates.
-      const withMeta = await Promise.all(articles.map(async (a) => {
-        try {
-          const res = await fetch(`/content/${a.file}`);
-          const raw = await res.text();
-          const { meta } = Legal.parseFrontmatter(raw);
-          return { ...a, ...meta };
-        } catch {
-          return a;
-        }
-      }));
-
-      listEl.innerHTML = withMeta.map(a => `
-        <article class="article-card">
-          <h2 class="article-card__title"><a href="/articles/${a.slug}">${a.title}</a></h2>
-          <p class="article-card__summary">${a.summary || ''}</p>
-          <div class="article-card__meta">
-            <span>Updated ${a.updated || ''}</span>
-            <span class="dot"></span>
-            <span>${a.readTime || ''}</span>
-          </div>
-          <a class="article-card__arrow" href="/articles/${a.slug}">Read document →</a>
-        </article>
-      `).join('');
-    } catch (err) {
-      listEl.innerHTML = `<p class="article-status">Couldn't load documents. Please refresh the page.</p>`;
-    }
-  })();
-</script>
 
 </body>
 </html>
