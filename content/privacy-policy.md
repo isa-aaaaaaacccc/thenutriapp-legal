@@ -9,7 +9,7 @@ summary: How Nutri collects, uses, stores, and protects personal data for its Si
 
 Nutri is a Singapore service. This Privacy Policy explains how Nutri ("we", "us", or "our") handles personal data when you use the Nutri app and related support services (the **Platform**).
 
-Our data protection contact is **privacy@nutri.com**. You may use this address for questions, complaints, withdrawal of consent, and requests to access or correct your personal data.
+Our data protection contact is **dpo@thenutriapp.com**. You may use this address for questions, complaints, withdrawal of consent, and requests to access or correct your personal data.
 
 This Policy is intended to meet the notification requirements under Singapore's Personal Data Protection Act 2012 ("PDPA"). It applies to personal data we collect, use, disclose, or control. It does not apply to data that remains solely on your device and is never transmitted to us, except where this Policy specifically says otherwise.
 
@@ -86,7 +86,7 @@ No system is completely secure. If a data breach is assessed as notifiable under
 
 ## 9. Access, Correction, and Withdrawal Requests
 
-You may contact **privacy@nutri.com** to:
+You may contact **dpo@thenutriapp.com** to:
 
 - ask what personal data we hold about you and how we have used or disclosed it within the preceding year;
 - correct personal data that is inaccurate or incomplete;
@@ -97,7 +97,7 @@ We may need to verify your identity and may charge a reasonable fee for an acces
 
 ## 10. Children
 
-Nutri is not directed to children under 13, and we do not knowingly collect personal data from them. If you believe a child has provided personal data without appropriate consent, contact **privacy@nutri.com**. We will investigate and take appropriate action. Where a user is not able to provide valid consent under applicable law, consent must be provided by a parent or legal guardian.
+Nutri is not directed to children under 13, and we do not knowingly collect personal data from them. If you believe a child has provided personal data without appropriate consent, contact **dpo@thenutriapp.com**. We will investigate and take appropriate action. Where a user is not able to provide valid consent under applicable law, consent must be provided by a parent or legal guardian.
 
 ## 11. Changes to This Policy
 
@@ -105,4 +105,4 @@ We may update this Policy when our practices or the law changes. We will update 
 
 ## 12. Contact Us
 
-For privacy questions, requests, or complaints, contact our data protection contact at **privacy@nutri.com**.
+For privacy questions, requests, or complaints, contact our data protection contact at **dpo@thenutriapp.com**.
